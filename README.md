@@ -4,26 +4,26 @@
 
 # ⚡ Minimal MCP AI Agent with Embedded Testing UI
 
-A clean, single-file implementation of a Model Context Protocol (MCP) AI Agent powered by **Groq (`openai/gpt-oss-120b`)**, **LangChain**, and **FastAPI**, featuring an embedded dark-mode testing UI[cite: 13].
+A clean, single-file implementation of a Model Context Protocol (MCP) AI Agent powered by **Groq (`openai/gpt-oss-120b`)**, **LangChain**, and **FastAPI**, featuring an embedded dark-mode testing UI.
 
 ---
 
 ## ✨ Features
 
 - **Built-in MCP Tools:**
-  - `analyze_text`: Analyzes text word/character count and sentiment indicators[cite: 13].
-  - `get_system_info`: Tracks real-time system metrics (CPU usage, memory consumption, and uptime using `psutil`)[cite: 13].
-- **LangChain Tool Calling:** The agent autonomously decides when and how to execute tools based on user queries[cite: 13].
-- **Embedded Web UI:** A modern sidebar interface to test queries, view tool execution logs, and monitor live status[cite: 13].
+  - `analyze_text`: Analyzes text word/character count and sentiment indicators.
+  - `get_system_info`: Tracks real-time system metrics (CPU usage, memory consumption, and uptime using `psutil`).
+- **LangChain Tool Calling:** The agent autonomously decides when and how to execute tools based on user queries.
+- **Embedded Web UI:** A modern sidebar interface to test queries, view tool execution logs, and monitor live status.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Backend:** FastAPI, Uvicorn, Python[cite: 13]
-- **AI / LLM:** LangChain, Groq API (`openai/gpt-oss-120b`)[cite: 13]
-- **System Monitoring:** `psutil`[cite: 13]
-- **Frontend:** Embedded HTML/CSS (Dark theme UI)[cite: 13]
+- **Backend:** FastAPI, Uvicorn, Python
+- **AI / LLM:** LangChain, Groq API (`openai/gpt-oss-120b`)
+- **System Monitoring:** `psutil`
+- **Frontend:** Embedded HTML/CSS (Dark theme UI)
 
 ---
 
